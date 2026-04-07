@@ -1,0 +1,4 @@
+rootProject.name = 'java-refactoring-practice'
+include '001'
+include '002'
+include '003'
